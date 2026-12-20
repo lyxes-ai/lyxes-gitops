@@ -25,7 +25,7 @@ spec:
     spec:
       containers:
         - name: lyxes-agents
-          image: index.docker.io/vijivenkadesh/lyxes-agents@sha256:24b944783cdf284c38a65edad60d248a1e5b81a3150c1ababfcb24101f12896e
+          image: docker.io/vijivenkadesh/lyxes-agents:d5aa0176dd46f8162e5f680b8ff2c7e0ab2bcaf4
           imagePullPolicy: IfNotPresent
           command:
             - /bin/sh
